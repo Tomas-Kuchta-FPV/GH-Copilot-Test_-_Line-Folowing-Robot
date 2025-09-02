@@ -1,0 +1,19 @@
+{
+    "base_throttle": 30,
+    "blur_kernel": 5,
+    "camera_index": 0,
+    "center_tolerance": 20,
+    "frame_height": 480,
+    "frame_width": 640,
+    "frequency": 320,
+    "hough_threshold": 30,
+    "max_line_gap": 15,
+    "min_line_length": 30,
+    "offset_left": 0,
+    "offset_right": 0,
+    "roi_height": 100,
+    "roi_y_offset": 0,
+    "steering_gain": 1.4,
+    "threshold_value": 220,
+    "throttle_gain": 0.8
+}
